@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "units": "mm",
+  "assembly": {
+    "file": "CAD/Sheet Metal PC Case Assembly.step",
+    "valid": true,
+    "solids": 290,
+    "invalid_solids": [],
+    "volume_mm3": 10045657.470315266,
+    "bounds_mm": [
+      -153.4,
+      -205.0,
+      0.0,
+      153.4,
+      217.0,
+      520.0
+    ],
+    "size_mm": [
+      306.8,
+      422.0,
+      520.0
+    ],
+    "passed": true
+  },
+  "sheet_parts": {
+    "file": "CAD/Sheet Metal PC Case Sheet Parts.step",
+    "valid": true,
+    "solids": 19,
+    "invalid_solids": [],
+    "volume_mm3": 1228467.629127877,
+    "bounds_mm": [
+      -151.0,
+      -205.0,
+      0.0,
+      151.0,
+      217.0,
+      520.0
+    ],
+    "size_mm": [
+      302.0,
+      422.0,
+      520.0
+    ],
+    "passed": true
+  },
+  "scope": "STEP import and solid validity checks. Assembly includes nominal hardware and component reference envelopes; its summed volume is not enclosure material volume or mass. No physical qualification is implied.",
+  "checked_on": "2026-11-26"
+}

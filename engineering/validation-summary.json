@@ -1,0 +1,44 @@
+{
+  "project": "Sheet Metal PC Case",
+  "release_date": "2026-11-26",
+  "status": "Planning and engineering reference. Unprototyped; not a complete fabrication kit or qualified product.",
+  "licence": "CERN-OHL-P-2.0",
+  "design_format": "STEP",
+  "supplied_geometry": "Two formed-solid STEP files. Sheet parts are in assembly positions, not flat patterns. The default full-I/O set includes three optional support parts. Alternatives and coupons are documented reference configurations only.",
+  "flat_cutting_files_supplied": false,
+  "automated_unfolding_supplied": false,
+  "reference_developments": "PDF drawings, nominal developed BOM sizes and bend coordinates are provisional planning references, not NC cutting authority. Fabricators must develop and qualify shop patterns from formed STEP and dimensions.",
+  "current_release_checks": {
+    "record": "export-validation.json",
+    "scope": "Fresh import and solid validity of both supplied STEP files after descriptive-field changes. No geometric entities were changed.",
+    "assembly_solids": 290,
+    "formed_sheet_solids": 19,
+    "assembly_volume_includes_reference_envelopes": true,
+    "assembly_volume_is_not_material_volume_or_mass": true
+  },
+  "retained_prior_engineering_records": {
+    "scope": "These records preserve earlier digital checks and dimensions. They were not rerun as clearance, manufacturing or electrical tests for this release.",
+    "assembly-check.json": "287 solid-bearing objects / 290 solids. Nineteen valid main sheets, no unexpected intersections. Nine intentional M03 thread-major/tap-drill representations remain explicit.",
+    "reference-intersections.json": "Eight intentional overlaps of nominal screw envelopes with undrilled SSD/PSU reference boxes. Actual permitted screw penetration is not waived.",
+    "component-clearances.json": "Board datums, twelve tray mounting positions and nominal component-envelope clearances. Only the actual board's mounting subset may be populated.",
+    "io-clearance-check.json": "No unexpected I/O solid clashes; ten continuous route allocations and 41 different-route checks. Nominal USB minimum 3 mm, audio about 2.994 mm. Actual board-dependent tails and supplier bend limits remain unqualified.",
+    "io-interfaces.json": "Nominal interfaces, selected topology, nonmaterial route allocations and configuration quantities; not a completely qualified installed harness."
+  },
+  "main_sheet_designs": 18,
+  "main_sheet_instances": 19,
+  "optional_sheet_instances": ["F01", "G01", "G02"],
+  "open_physical_gates": [
+    "Material, grain direction, inside radius, bend allowance, springback, joggles, kerf and forming-tool access",
+    "Insert setting, finished shim stack, removal and coating fit",
+    "Real PCI card/bracket/cover and rear-shield gauge; documented PCI setback discrepancy 0.4572 mm",
+    "Selected motherboard and standoff subset, cooler, RAM, GPU, PSU, SSD, fans and real cable fit",
+    "Allowed screw penetration, joint engagement and service/tool access",
+    "Actual I/O variant, module threads, screw bottoming, plug hood corners and finished audio panel below 1.2 mm",
+    "Cable protection, grommet, strain relief, board-specific tails and supported header connections",
+    "Complete electrical-chain operation, C orientations, throughput, hot-plug and standard 5 V current budget; no PD, Alt Mode, USB4, Thunderbolt or certification claim",
+    "Protective-earth and bonding continuity with the actual finish",
+    "Loaded thermal, structural, handling/load and safety qualification; handles unrated and empty-case only"
+  ],
+  "physical_tests_performed_for_this_release": false,
+  "new_clearance_or_fabrication_validation_claimed": false
+}

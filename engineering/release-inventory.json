@@ -1,0 +1,154 @@
+{
+  "project": "Sheet Metal PC Case",
+  "release_date": "2026-11-26",
+  "purpose": "Planning and engineering reference, not a complete fabrication kit",
+  "CAD_format": "STEP",
+  "CAD_files": 2,
+  "flat_cutting_files": 0,
+  "guide_pages": 41,
+  "file_count": 24,
+  "files": [
+    "ASSEMBLY-NOTES.md",
+    "CAD/Sheet Metal PC Case Assembly.step",
+    "CAD/Sheet Metal PC Case Sheet Parts.step",
+    "IO-ASSEMBLY.md",
+    "LICENSE.txt",
+    "NOTICE.md",
+    "README.md",
+    "Sheet Metal PC Case Drawings and Build Guide.pdf",
+    "assembly-check.json",
+    "bend-schedule.csv",
+    "component-clearances.json",
+    "export-validation.json",
+    "hardware-bom-detail.json",
+    "hardware-bom.csv",
+    "io-clearance-check.json",
+    "io-interfaces.json",
+    "joint-schedule.csv",
+    "joint-schedule.json",
+    "purchased-components.csv",
+    "reference-intersections.json",
+    "references.json",
+    "release-inventory.json",
+    "sheet-parts-bom.csv",
+    "validation-summary.json"
+  ],
+  "integrity_scope": "Sizes and SHA256 values cover all payload files except this inventory itself.",
+  "integrity": [
+    {
+      "file": "ASSEMBLY-NOTES.md",
+      "bytes": 20995,
+      "sha256": "22dacd024f5ed12095ff80bba6f6a580c36bc94bf11cfb62a077647be7efbe05"
+    },
+    {
+      "file": "CAD/Sheet Metal PC Case Assembly.step",
+      "bytes": 8813517,
+      "sha256": "a4b744fb7890fac9145f7f7c0aef749e67bc44f33903a7990e37f1fbd586c038"
+    },
+    {
+      "file": "CAD/Sheet Metal PC Case Sheet Parts.step",
+      "bytes": 5698433,
+      "sha256": "0f953411be516cf73b11e61947a80e120ac4395f4f08ab4acaabb70b7bddcfcd"
+    },
+    {
+      "file": "IO-ASSEMBLY.md",
+      "bytes": 13828,
+      "sha256": "782d40fd593487826ba67de12be6f87f5ff348c94addadf3aeb71ab28321f687"
+    },
+    {
+      "file": "LICENSE.txt",
+      "bytes": 8855,
+      "sha256": "eeecc593866fa1c3b80189c7e3dc0ceb77740557fa92f81771f891cc54c579cb"
+    },
+    {
+      "file": "NOTICE.md",
+      "bytes": 1727,
+      "sha256": "ce171735ae2483dda98f5cbd34c0fb26f48e437bad3add7c6b195842078e7ca8"
+    },
+    {
+      "file": "README.md",
+      "bytes": 5294,
+      "sha256": "b100afefc367efe53af8f917fd52f66463fa8c8a7e0c2c8ba2cc76dda45b9861"
+    },
+    {
+      "file": "Sheet Metal PC Case Drawings and Build Guide.pdf",
+      "bytes": 3520844,
+      "sha256": "d18642348c5e12af6d60957c7404db4e13a95727ada5d5fef8c672e0e14f66b1"
+    },
+    {
+      "file": "assembly-check.json",
+      "bytes": 3636,
+      "sha256": "88cd68ef4e8ecb10ca58d6d0ed90b7283592a64ecf512b09e38913bac6e9c374"
+    },
+    {
+      "file": "bend-schedule.csv",
+      "bytes": 8056,
+      "sha256": "3936a02c5abad990240f1f166c5ab3dca1ce523271738085a8716ccc614bc11d"
+    },
+    {
+      "file": "component-clearances.json",
+      "bytes": 2789,
+      "sha256": "29dd0e4751d1d69d9df413dd246ee0d0111be1f534f76193d7c6c1755a3af017"
+    },
+    {
+      "file": "export-validation.json",
+      "bytes": 1013,
+      "sha256": "b118b566b6a673103f202e96842f0a140cc486ad6656a77eda29b7b474728246"
+    },
+    {
+      "file": "hardware-bom-detail.json",
+      "bytes": 39563,
+      "sha256": "4d8b4f873f09247252bb520cbec5a6711f6cd2bda20bcd91548331d42bdfb71d"
+    },
+    {
+      "file": "hardware-bom.csv",
+      "bytes": 11418,
+      "sha256": "c19aace1b9202498cbad9ff99fb1c707e2844d1760cfaaf4d05e1b14c90f3193"
+    },
+    {
+      "file": "io-clearance-check.json",
+      "bytes": 16082,
+      "sha256": "dfe3c312383cca75fabce829106cfa251c6f4d428d16a3b717872736df396671"
+    },
+    {
+      "file": "io-interfaces.json",
+      "bytes": 13104,
+      "sha256": "7a43e260d5fb4d551305940976352b00c360e5756e4c46fa2c52a452b994b3e8"
+    },
+    {
+      "file": "joint-schedule.csv",
+      "bytes": 4271,
+      "sha256": "9717676ea7c5d9891e9e0a509e60a6421187ce9f1ef10c2af58ffa3c87c53e7e"
+    },
+    {
+      "file": "joint-schedule.json",
+      "bytes": 7155,
+      "sha256": "2d1e9bae73d95339f400f9968860eeecbd9d4fe60e70cd976de8a317ffd6edd8"
+    },
+    {
+      "file": "purchased-components.csv",
+      "bytes": 3262,
+      "sha256": "93cd41deb644a5a273a358501b507b1ca235dc704deae642ddaa91c3b671e3db"
+    },
+    {
+      "file": "reference-intersections.json",
+      "bytes": 860,
+      "sha256": "077858efd730187d3477d93190a6df1a75faa38f6efbde6a78d0ba1c500f1006"
+    },
+    {
+      "file": "references.json",
+      "bytes": 4692,
+      "sha256": "8115bedf79cb75bba51a2b4803d133330db845f9cd7083730893f749c7ca529b"
+    },
+    {
+      "file": "sheet-parts-bom.csv",
+      "bytes": 4135,
+      "sha256": "edd02824e6a52c65b9d92ee50d06fd73e59eb359a11c0ef306b3c50f0be2b39c"
+    },
+    {
+      "file": "validation-summary.json",
+      "bytes": 3709,
+      "sha256": "4fc482d55be3525b27cf0af151aebbb50d797cca8e67b96f7a89148a52dabfd1"
+    }
+  ]
+}
