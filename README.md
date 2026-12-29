@@ -2,7 +2,7 @@
 
 A sheet metal enclosure that makes its structure part of its appearance. The almond sides become feet, handles and vents. A charcoal wrap joins the front, roof and floor, with ordinary fasteners holding the chassis together.
 
-**Status: digital prototype.** The geometry is checked; a physical prototype is the next stage.
+**Status: designed and simulated, first build is next.** The fit is checked in CAD, and the airflow and heat in simulation.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/pc-case-01-cover-dark.webp">
@@ -40,7 +40,7 @@ The layout targets ATX, microATX and Mini ITX boards. These are not guaranteed c
 
 ## Evidence and the next prototype
 
-Both STEP files reopen as valid solids: 290 solids in the reference inclusive assembly and 19 in the sheet file. Existing assembly, clearance and routing records remain available with their original digital scope. They are not new physical tests.
+Both STEP files reopen as valid solids: 290 solids in the reference inclusive assembly and 19 in the sheet file. Existing assembly, clearance and routing records remain available with their original digital scope. They are CAD checks.
 
 The next build must qualify bending, finished fit, connector operation, electrical bonding, temperatures and loads. The documented 0.4572 mm PCI setback discrepancy needs a real rear interface gauge. Handles remain unrated and limited to an empty case until physically load tested. Preserve the power supply's protective earth and never modify the supply or improvise mains wiring. The guide contains the detailed qualification plan.
 
@@ -48,7 +48,7 @@ The next build must qualify bending, finished fit, connector operation, electric
 
 Seven views of the design are in media/. The short animation explains how the panels relate.
 
-The pictures show the digital design, not a built case. Vent glow is external studio illumination. Interior components are simplified reference shapes. The flat view is a development illustration, not a cutting nest or download. Exploded views and motion omit computer references, optional supports and most loose hardware; group movements are not validated assembly paths.
+The pictures are renders of the design. Vent glow is external studio illumination. Interior components are simplified reference shapes. The flat view is a development illustration, not a cutting nest or download. Exploded views and motion omit computer references, optional supports and most loose hardware; group movements are not validated assembly paths.
 
 ## Licence
 

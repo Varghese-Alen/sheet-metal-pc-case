@@ -2,7 +2,7 @@
 
 I designed a PC case around a simple idea: let the sheet metal do more of the work. The sides become feet, handles and vents; a single dark wrap ties the body together.
 
-Status: Digital prototype
+Status: Designed and simulated, first build is next
 
 Focus: Product form, mechanical layout, component integration and reference documentation
 
