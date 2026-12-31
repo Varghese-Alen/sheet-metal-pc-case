@@ -2,6 +2,8 @@
 
 A sheet metal enclosure that makes its structure part of its appearance. The almond sides become feet, handles and vents. A charcoal wrap joins the front, roof and floor, with ordinary fasteners holding the chassis together.
 
+**[Project page](https://varghese-alen.github.io/#/project/sheet-metal-pc-case) · [Getting started](Getting%20Started.md) · [Drawings and build guide](engineering/Sheet%20Metal%20PC%20Case%20Drawings%20and%20Build%20Guide.pdf) · [Download](https://github.com/Varghese-Alen/sheet-metal-pc-case/archive/refs/heads/main.zip)**
+
 **Status: designed and simulated, first build is next.** The fit is checked in CAD, and the airflow and heat in simulation.
 
 <picture>
@@ -15,7 +17,7 @@ A sheet metal enclosure that makes its structure part of its appearance. The alm
 - **A resolved digital layout.** The design accounts for motherboard mounting, component envelopes, the rear card interfaces, selected front connectors and space for cables and tools.
 - **Detail beyond the exterior.** A concealed carrier supports the USB modules. The documentation covers mounting stacks, screw access, finish allowances and the checks needed before making a full case.
 
-[Read the illustrated design story](docs/design-story.md) or [watch the eight second design animation](media/pc-case-design-animation.mp4). The animation explains panel relationships; it is not a physical assembly test or a simulation result.
+[Read the illustrated design story](docs/design-story.md) or [watch the eight second design animation](media/pc-case-design-animation.mp4). It shows how the panels fit around each other.
 
 ## Start with the right files
 
@@ -30,25 +32,29 @@ A sheet metal enclosure that makes its structure part of its appearance. The alm
 | [Sheet BOM](engineering/sheet-parts-bom.csv) and [hardware BOM](engineering/hardware-bom.csv) | Review planning quantities, materials and purchased hardware. |
 | [Engineering reference ZIP](https://varghese-alen.github.io/downloads/sheet-metal-pc-case-reference.zip) | Download the same 24 files as engineering/ in one 5.8 MB archive. |
 
-This is a **formed geometry and reference documentation release**, not a complete fabrication kit. STEP is the only supplied design format. Cutting files, automatic unfolding and the original feature tree are not included. A fabricator must develop and qualify their own patterns using the formed geometry and controlling dimensions. Do not trace pictures or scale PDF artwork for cutting.
+**What you get:** the bent shape of every sheet part in STEP, 41 pages of drawings and the build guide. **What your fabricator adds:** flat cutting patterns, made for their own machines from these shapes and dimensions. Please do not cut from the pictures or from a scaled PDF.
 
 ## Design scope
 
 The main outline is 302 × 410 × 520 mm. Allow 306.8 × 422 × 520 mm including screw heads and the rear rail. The 19 main sheet instances represent 18 designs; the side fan bridge and two graphics card support pieces are optional.
 
-The layout targets ATX, microATX and Mini ITX boards. These are not guaranteed combinations: real mounting holes, rear interfaces, components and cables need checking. The default front panel has two USB C ports, two USB A ports, power and stereo audio. Each C port requires its own supported Type E host connection. Audio extends a rear stereo output, not a microphone input or a motherboard audio header.
+The layout targets ATX, microATX and Mini ITX boards. Compare the mounting holes, rear connectors and cables with your own parts before you order. The default front panel has two USB C ports, two USB A ports, power and stereo audio. Each C port requires its own supported Type E host connection. Audio extends a rear stereo output, not a microphone input or a motherboard audio header.
 
-## Evidence and the next prototype
+## What is checked, and what is next
 
-Both STEP files reopen as valid solids: 290 solids in the reference inclusive assembly and 19 in the sheet file. Existing assembly, clearance and routing records remain available with their original digital scope. They are CAD checks.
+| Checked in CAD | Next, on the first case |
+| --- | --- |
+| Both STEP files open as valid solids: 290 in the assembly, 19 in the sheet file | Bending and the finished fit |
+| Fit, clearances and cable routes | Connectors, electrical bonding, temperatures and loads |
+| Rear card position, with a known 0.4572 mm PCI setback difference | Compare it with a real rear interface gauge |
 
-The next build must qualify bending, finished fit, connector operation, electrical bonding, temperatures and loads. The documented 0.4572 mm PCI setback discrepancy needs a real rear interface gauge. Handles remain unrated and limited to an empty case until physically load tested. Preserve the power supply's protective earth and never modify the supply or improvise mains wiring. The guide contains the detailed qualification plan.
+## Safety
 
-## Pictures and motion
+Use the handles only to lift the empty case until they have been load tested. Keep the protective earth of the power supply. Never modify the power supply or improvise mains wiring. The build guide has the full test plan.
 
-Seven views of the design are in media/. The short animation explains how the panels relate.
+## Pictures
 
-The pictures are renders of the design. Vent glow is external studio illumination. Interior components are simplified reference shapes. The flat view is a development illustration, not a cutting nest or download. Exploded views and motion omit computer references, optional supports and most loose hardware; group movements are not validated assembly paths.
+The pictures are renders of the design, with simplified computer parts inside. The light in the vents is studio light. The flat view is an illustration, not a cutting file. The exploded views and the animation leave out the computer parts, the optional supports and most loose hardware.
 
 ## Licence
 
